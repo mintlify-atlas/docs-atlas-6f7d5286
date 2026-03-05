@@ -1,0 +1,110 @@
+{
+  "projectType": "frontend",
+  "projectName": "E-Commerce Vue App",
+  "projectDescription": "A modern Vue 3 e-commerce frontend application with product browsing, categories, and reusable components.",
+  "theme": "almond",
+  "primaryColor": "#218ecc",
+  "lightColor": "#ebf7f8",
+  "darkColor": "#7c98b0",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/architecture",
+              "concepts/routing",
+              "concepts/state-management",
+              "concepts/api-integration"
+            ]
+          },
+          {
+            "group": "Components",
+            "pages": [
+              "components/overview",
+              "components/button",
+              "components/card",
+              "components/input",
+              "components/modal",
+              "components/carousel",
+              "components/navbar",
+              "components/footer",
+              "components/tooltip"
+            ]
+          },
+          {
+            "group": "Views",
+            "pages": [
+              "views/home",
+              "views/product-details",
+              "views/products-category"
+            ]
+          },
+          {
+            "group": "Styling",
+            "pages": [
+              "styling/tailwind",
+              "styling/icons"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Stores",
+            "pages": [
+              "api/stores/global",
+              "api/stores/home",
+              "api/stores/product-details",
+              "api/stores/products-category"
+            ]
+          },
+          {
+            "group": "Router",
+            "pages": [
+              "api/router"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Reusable Vue 3 components",
+    "Product browsing and categories",
+    "Pinia state management",
+    "Vue Router navigation",
+    "TailwindCSS styling",
+    "FontAwesome icons",
+    "Axios API integration",
+    "Responsive design"
+  ],
+  "publicApiSurface": [
+    "Button component",
+    "Card component",
+    "Input component",
+    "Modal component",
+    "Carousel component",
+    "NavBar component",
+    "Footer component",
+    "ToolTip component",
+    "SearchProduct component",
+    "ProductCarousel component",
+    "useGlobalStore",
+    "useHomeStore",
+    "useProductDetailsStore",
+    "useProductsCategoryStore"
+  ]
+}
